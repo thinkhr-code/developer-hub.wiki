@@ -5,3 +5,6 @@ This wiki contains information about ThinkHR's products and services, as well as
 We hope you find everything you need, but if there's something we've missed or that needs correcting please let us know.
 
 [Developer Support](mailto:developersupport@thinkhr.com)
+
+### Topic Index
+* [ThinkHR SKUs](ThinkHR-SKUs)
