@@ -8,3 +8,4 @@ We hope you find everything you need, but if there's something we've missed or t
 
 ### Topic Index
 * [ThinkHR SKUs](ThinkHR-SKUs)
+* [Single Sign-On (SSO) - One click access to ThinkHR](Single-Sign-On-(SSO)---One-click-access-to-ThinkHR)
