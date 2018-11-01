@@ -1,3 +1,4 @@
+![Single Sign-on Options](images/Single-Sign-on.png)
 # **_[Single Sign-on (SSO)][Appendix]_** for the ThinkHR Platform Application (apps.thinkhr.com)
 
 ThinkHR currently uses a proprietary solution to provide access to the ThinkHR platform application.  This proprietary solution requires a shared key and a mapped user field to provide **_[authentication][Appendix]_** and **_[authorization][Appendix]_** for ThinkHR application resources.
