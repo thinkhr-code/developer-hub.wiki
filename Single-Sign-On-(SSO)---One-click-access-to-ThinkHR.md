@@ -27,13 +27,13 @@ Sample API calls are also part of our [Postman Collection][Postman Collection]
 
 ## **_[SSO][Appendix]_** using OIDC is available on the ThinkHR platform for the following use cases:
 
-### Option 1 : Utilize **_[SSO][Appendix]_** to access the ThinkHR Platform APIs, ThinkHR acts as the **_[IDP][Appendix]_**
+### Option 1 : Utilize **_[SSO][Appendix]_** to access the ThinkHR Platform, ThinkHR acts as the **_[IDP][Appendix]_**
 
 1. Client accesses the ThinkHR Identity Token API using their client credentials, a grantType of 'sso' and the mappedValue of the user they wish to sign-on as. (Samples showing this transaction are available both within
 the Postman Collection and the samples/oidc directory.)
-2. Once the credentials and user information are validated an access token and refresh token will be returned.  
-3. The access token may now be submitted in the Authorization Header as a Bearer Token for all ThinkHR Platform APIs.  Data requests are restricted based on the user's permissions and roles.
-
+2. Once the credentials and user information are validated an access token, refresh token, and sso_url will be returned.  
+3. The access token may now be submitted in the Authorization Header as a Bearer Token for all ThinkHR Platform APIs.  Data requests are restricted based on the user's permissions and roles.  The refresh token may be used to acquire a new access token once the current one has expired.
+4. The sso_url may now be used to forward the user to our web application.  Just redirect the user to the provided URI and they will be deposited into the ThinkHR web application.
 
 ### Option 2 : Utilize **_[SSO][Appendix]_** to access the ThinkHR Platform APIs, a Third-Party acts as the **_[IDP][Appendix]_** (e.g. Google)
 
