@@ -1,5 +1,5 @@
 ![Single Sign-on Options](images/Single-Sign-on.png)
-# **_[Single Sign-on (SSO)][Appendix]_** for the Mineral&trade;Platform Application (apps.trustmineral.com)
+# **_[Single Sign-on (SSO)][Appendix]_** for the Mineral&trade; Platform Application (apps.trustmineral.com)
 
 Mineral&trade; currently uses a proprietary solution to provide access to the Mineral&trade; platform application.  This proprietary solution requires a shared key and a mapped user field to provide **_[authentication][Appendix]_** and **_[authorization][Appendix]_** for Mineral&trade; application resources.
  
