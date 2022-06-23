@@ -1,4 +1,4 @@
-When creating Companies on the ThinkHR platform the Industry field is restricted to one of the following values:
+When creating Companies on the Mineral&trade; platform the Industry field is restricted to one of the following values:
 
 * Agriculture
 * Construction
