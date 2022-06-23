@@ -35,7 +35,7 @@ the Postman Collection and the samples/oidc directory.)
 3. The access token may now be submitted in the Authorization Header as a Bearer Token for all Mineral&trade; Platform APIs.  Data requests are restricted based on the user's permissions and roles.  The refresh token may be used to acquire a new access token once the current one has expired.
 4. The sso_url may now be used to forward the user to our web application.  Just redirect the user to the provided URI and they will be deposited into the Mineral&trade; web application.
 
-### Option 2 : Utilize **_[SSO][Appendix]_** to access the Mineral&trade; Platform APIs, a Third-Party acts as the **_[IDP][Appendix]_** (e.g. Google) - 3-legged Standard
+### Option 2 : Utilize **_[SSO][Appendix]_** to access the Mineral&trade; Platform APIs, a Third-Party (e.g., Google) acts as the **_[IDP][Appendix]_** - 3-legged Standard
 
 1. Client application logs in to the IDP and receives and identity token and access token.
 2. Client accesses the Mineral&trade; Identity Token API using their client credentials, a grantType of 'openid', the identity token and the access token.
@@ -43,7 +43,7 @@ the Postman Collection and the samples/oidc directory.)
 4. The access token may now be submitted in the Authorization Header as a Bearer Token for all Mineral&trade; Platform APIs.  Data requests are restricted based on the user's permissions and roles.
 
 
-### Option 3 : Utilize **_[SSO][Appendix]_** to access the Mineral&trade; Platform web application, a Third-Party acts as the **_[IDP][Appendix]_** (e.g. Google) - 3-legged Standard
+### Option 3 : Utilize **_[SSO][Appendix]_** to access the Mineral&trade; Platform web application, a Third-Party (e.g., Google) acts as the **_[IDP][Appendix]_** - 3-legged Standard
 
 1. Client application logs in to the IDP and receives and identity token and access token.
 2. Client accesses the Mineral&trade; Identity Token API using their client credentials, Mineral&trade; partner Id, a grantType of 'openid', the identity token and the access token.
