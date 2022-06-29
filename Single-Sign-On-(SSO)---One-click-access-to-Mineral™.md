@@ -1,9 +1,11 @@
-![Single Sign-on Options](images/Single-Sign-on.png)
+![SSO Options](https://user-images.githubusercontent.com/103222637/176558236-0f40dd0e-24de-4e44-9e67-79769415774a.png)
+
 # **_[Single Sign-on (SSO)][Appendix]_** for the Mineral&trade; Platform Application (apps.trustmineral.com)
 
 Mineral&trade; currently uses a proprietary solution to provide access to the Mineral&trade; platform application.  This proprietary solution requires a shared key and a mapped user field to provide **_[authentication][Appendix]_** and **_[authorization][Appendix]_** for Mineral&trade; application resources.
  
 Implementation Options:
+
 * Client Site - Utilizes JavaScript to dynamically generate the Mineral&trade; application link.
 * Server Side - Utilizes AES-256 CBC encryption to generate the token for the Mineral&trade; application link.
 
